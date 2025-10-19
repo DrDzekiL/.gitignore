@@ -1,0 +1,9 @@
+# === Hermes GitHub Safe Rules ===
+*.json
+*.ini
+*.log
+__pycache__/
+.vscode/
+.idea/
+*.tmp
+*.bak
